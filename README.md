@@ -4,9 +4,11 @@ A sanitized adaptation of [Dillion Verma’s MIT-licensed Magic UI portfolio](ht
 
 [Live Spy UI template](https://spyui.online/templates/yugha-portfolio) · [Original public preview](https://yugha-demo-portfolio.vercel.app/)
 
-![Rendered sanitized desktop preview](preview.png)
+![Rendered sanitized desktop preview](preview-loaded.png)
 
-![Rendered sanitized mobile preview](preview-mobile.png)
+![Rendered project section with original illustrations](preview-projects-loaded.png)
+
+![Rendered sanitized mobile preview](preview-mobile-loaded.png)
 
 ## Run locally
 
